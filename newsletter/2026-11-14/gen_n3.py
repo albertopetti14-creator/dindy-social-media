@@ -5,7 +5,7 @@ ICON = 'https://raw.githubusercontent.com/albertopetti14-creator/dindy-social-me
 LAB = "font-family:'Archivo Expanded',Archivo,'Helvetica Neue',Arial,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:600;"
 RED, INK, GRN = '#E8694A', '#0E0F0E', '#3B8C5E'
 
-PREVIEW = 'Nvidia perde il suo fondatore, la BCE pensa al rialzo, arriva il tetto al gas: la settimana dei tuoi soldi in 3 minuti.'
+PREVIEW = 'Nvidia perde il suo fondatore, arriva il tetto al gas, S&P conferma l’Italia: la settimana dei tuoi soldi in 3 minuti.'
 SUBJECT = 'Huang lascia Nvidia. Bollette: arriva il tetto al gas.'
 
 def link(u, t): return f'<a href="{u}" style="color:#8C918B;text-decoration:underline;">{t}</a>'
@@ -74,20 +74,20 @@ cards = [
       'Un rialzo dei tassi rende più caro il denaro preso in prestito e più remunerato quello messo da parte. Chi ha un mutuo variabile lo vede nella rata, chi ha un conto deposito o titoli a breve nel rendimento. Ogni contratto è diverso: vale la pena guardare le proprie condizioni.',
       f"{link(S['lane'], 'Teleborsa')} (10/11), {link(S['zacks'], 'Zacks/Yahoo Finance')} (12/11)"),
  card(4, 'Bollette', 'Approvato il decreto bollette.', 'Arriva il tetto al prezzo del gas.',
-      'Al terzo tentativo, lunedì 9 novembre il Consiglio dei ministri ha approvato il decreto. La misura principale è un tetto al prezzo del gas usato nelle centrali elettriche: 58,9 euro al megawattora, contro una quotazione di 82,2. In tutto vengono mobilitati più di 3 miliardi. Il ministro Pichetto Fratin parla di un calo medio di circa 15 euro al megawattora da gennaio, cioè un prezzo finale dell’energia più basso del 4-5%. Per le famiglie il risparmio stimato è piccolo: circa 17 euro l’anno secondo il think tank Ecco; i benefici maggiori vanno alle imprese che consumano molta energia.',
+      'Al terzo tentativo, lunedì 9 novembre il Consiglio dei ministri ha approvato il decreto. La misura principale è un tetto al prezzo del gas usato nelle centrali elettriche: 58,9 euro al megawattora, contro una quotazione di 82,2. In tutto vengono mobilitati più di 3 miliardi. Il ministro Pichetto Fratin parla di un calo medio di circa 15 euro al megawattora da gennaio, cioè un prezzo finale dell’energia più basso del 4-5%. Per le famiglie il risparmio stimato è piccolo: circa 17 euro l’anno secondo il think tank Ecco; i benefici maggiori vanno alle imprese che consumano molta energia. Intanto il petrolio resta altalenante: sceso sotto i 90 dollari martedì, giovedì il Brent ha chiuso a 95,82.',
       stats([('Tetto gas', '58,9', INK, '€/MWh'), ('Prezzo attuale', '82,2', RED, '€/MWh'), ('Famiglia tipo', '~17 €', GRN, 'l’anno, stima Ecco')]),
       'Non serve fare domanda: gli effetti arriveranno in bolletta, ma il governo stesso dice che richiederanno tempo. Se hai un ISEE basso, i bonus sociali per luce e gas restano lo strumento che pesa di più.',
-      f"{link(S['espresso'], 'L’Espresso')} (10/11), {link(S['pichetto'], 'SoldiOnline/ANSA')} (9/11)"),
- card(5, 'Energia', 'Il petrolio sotto i 90 dollari,', 'poi torna a salire.',
-      'Dopo un −6% lunedì, martedì mattina il Brent è sceso sotto i 90 dollari al barile, ai minimi da agosto, sulla fiducia nei negoziati per lo Stretto di Hormuz. Da mercoledì nuove tensioni in Medio Oriente lo hanno fatto risalire: giovedì 12 ha chiuso a 95,82 dollari (+3,3% in un giorno), anche dopo che Trump ha scritto che a Washington «non serve più» un accordo con l’Iran. Sulla settimana il prezzo resta comunque un po’ più basso di quello di venerdì scorso.',
-      stats([('Brent', '95,82 $', INK, 'chiusura 12/11'), ('Nel giorno', '+3,3%', RED, '12/11'), ('Minimo', '&lt; 90 $', GRN, '10/11, da agosto')]),
-      'Il petrolio si muove con le notizie geopolitiche, a volte di diversi punti in un giorno. Per benzina e bollette conta la tendenza di qualche mese, non la singola giornata.',
-      f"{link(S['oil10'], 'SoldiOnline')} (10/11), {link(S['oil12'], 'El blog del Euríbor')} (chiusure 12/11), {link(S['zacks'], 'Zacks/Yahoo Finance')}"),
+      f"{link(S['espresso'], 'L’Espresso')} (10/11), {link(S['pichetto'], 'SoldiOnline/ANSA')} (9/11), {link(S['oil12'], 'El blog del Euríbor')} (Brent 12/11)"),
+ card(5, 'Rating', 'S&amp;P conferma l’Italia a BBB+.', 'La promozione può aspettare.',
+      'Venerdì sera l’agenzia S&amp;P Global ha lasciato invariato il suo giudizio sul debito italiano: BBB+, con prospettive (outlook) positive. Alla vigilia si parlava di un possibile salto ad A−, il primo gradino della “serie A”. S&amp;P apprezza i conti con l’estero in attivo e un debito pubblico che dovrebbe scendere lentamente fino al 2028. Tra i rischi indica un deficit più alto nel 2027, anno di elezioni, per aiuti sull’energia e difesa, e una crescita debole quando finiranno i fondi europei del PNRR. Il ministro Giorgetti: «In tempi così difficili una conferma rappresenta un successo».',
+      stats([('S&amp;P', 'BBB+', INK, 'confermato 13/11'), ('Outlook', 'positivo', GRN, 'invariato'), ('Gradino sopra', 'A−', '#8C918B', 'non ancora')]),
+      'Il rating è un voto sulla capacità di un Paese di ripagare i suoi debiti. Un voto migliore di solito fa scendere un po’ i rendimenti dei BTP, uno peggiore li fa salire. Questa volta non cambia nulla: per chi ha BTP non ci sono effetti diretti, e lunedì lo spread dirà come l’hanno presa i mercati.',
+      f"{link('https://www.italpress.com/sp-conferma-per-litalia-il-rating-bbb-a-2-outlook-positivo/', 'Italpress')} (13/11), {link('https://www.ilgiornale.it/news/politica-economica/sp-conferma-i-rating-sullitalia-giorgetti-in-tempi-difficili-e-un-successo/', 'il Giornale')} (13/11), {link('https://www.milanofinanza.it/news/btp-verdetto-di-s-p-sull-italia-il-13-novembre-promozione-in-serie-a-o-doccia-fredda-cosa-cambia-per-202611121754034599', 'Milano Finanza')} (12/11)"),
 ]
 
 INDEX = ['Jensen Huang lascia Nvidia, il titolo −4,34%', 'Piazza Affari +3,61% in settimana, spread a 106',
          'BCE: anche Lane apre al rialzo di dicembre', 'Approvato il decreto bollette con il tetto al gas',
-         'Petrolio sotto i 90 $, poi risale']
+         'S&amp;P conferma il rating dell’Italia: BBB+']
 
 idx = ''.join(f'\n        <tr><td style="border-top:1px solid #E3E5E0;padding:12px 0;font-size:15px;line-height:21px;color:#0E0F0E;"><span style="color:#8C918B;padding-right:10px;">{i+1}</span>{t}</td></tr>' for i, t in enumerate(INDEX))
 
@@ -122,7 +122,7 @@ html = f'''<!doctype html>
   <tr><td class="px" style="padding:40px 32px 6px 32px;">
     <div style="{LAB}color:#44614F;">Le 5 della settimana · N. 3 · 14 novembre</div>
     <div class="h1" style="padding-top:16px;font-size:44px;line-height:46px;font-weight:600;letter-spacing:-2px;color:#0E0F0E;">Huang lascia Nvidia. <span style="color:#8C918B;">Bollette: arriva il tetto al gas.</span></div>
-    <div style="padding-top:18px;font-size:17px;line-height:27px;color:#5C615B;">Buongiorno! Settimana movimentata: il fondatore di Nvidia se n’è andato all’improvviso, la BCE si avvicina al rialzo di dicembre e il decreto bollette, dopo due rinvii, è stato approvato. Ecco cosa conta per i tuoi soldi. Wall Street aggiornata alla chiusura di giovedì 12 novembre, Piazza Affari a venerdì 13.</div>
+    <div style="padding-top:18px;font-size:17px;line-height:27px;color:#5C615B;">Buongiorno! Settimana movimentata: il fondatore di Nvidia se n’è andato all’improvviso, la BCE si avvicina al rialzo di dicembre e il decreto bollette, dopo due rinvii, è stato approvato. E venerdì sera S&amp;P ha confermato il voto sull’Italia. Ecco cosa conta per i tuoi soldi. Wall Street aggiornata alla chiusura di giovedì 12 novembre, Piazza Affari a venerdì 13.</div>
   </td></tr>
 
   <tr><td class="px" style="padding:24px 32px 28px 32px;">
